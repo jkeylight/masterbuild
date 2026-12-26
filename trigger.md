@@ -1,11 +1,13 @@
-TRIGGER: TECH: BUILD ONE-PAGE
-GENRE: [Yoga / Film / Fashion / Cafe / Architecture]
-PROJECT DNA:
-- Brand Name: [name]
-- Primary Aesthetic: [from genre module]
-- Secondary Aesthetic: [optional]
-- Emotional Promise: [transformation]
-- Sacred Object: [object]
-HERO TYPE: [from genre module]
-MOTION PERSONALITY: [mechanical/flowing/glitch/pulsing/meditative]
-STRICT CONSTRAINT: [one hard rule]
+# MASTERBUILD PROJECT TRIGGER
+
+MODE: [PLAN MODE / BUILD MODE / REVIEW MODE]
+GENRE: [YOGA / SPIRITUAL / FITNESS / FILM / FILMMAKER / FASHION / HOSPITALITY / ARCHITECTURE]
+PROJECT: [BRAND OR PROJECT NAME]
+BRIEF: [OPTIONAL ONE-LINE DESCRIPTION]
+REFERENCE: [OPTIONAL URLS OR FILES]
+
+Short form: GENRE: BRAND NAME
+
+A short trigger starts discovery and planning. It does not authorise implementation.
+
+Use APPROVED — BUILD only after reviewing and approving the Project DNA and scope.
